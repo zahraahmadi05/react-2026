@@ -1,32 +1,24 @@
 import { useState } from "react";
 import Footer from "../../components/footer/Footer";
 import Navbar from "../../components/navbar/Navbar";
+import Input from "../../components/inputs/Inputs";
+import Textarea from "../../components/textArea/TextArea";
 
 function CreateArticle() {
   const [article, setArticle] = useState({
     title: "",
     date: "",
+    author: "",
+    readingTime: "",
   });
 
   const [newArticle, setNewArticle] = useState("");
 
   const changeArticle = (e) => {
-    setNewArticle(e.target.name, e.target.value);
-
-    switch (e.target.name) {
-      case "title":
-        setArticle({
-          title: e.target.value,
-        });
-        break;
-      case "date":
-        setArticle({
-          date: e.target.value,
-        });
-        break;
-      default:
-        break;
-    }
+    setArticle((prevState) => ({
+      ...prevState,
+      [e.target.name]: e.target.value,
+    }));
   };
 
   return (
@@ -38,25 +30,32 @@ function CreateArticle() {
           <h1 className="text-2xl text-red-950 font-bold">Create An Article</h1>
         </div>
 
-        <div className="p-6">
-          <label className="block text-left text-2xl font-bold">Title</label>
-          <input
-            name="title"
-            onChange={changeArticle}
-            type="text"
-            className="p-6 border-2 border-blue-600 w-300 rounded-2xl mt-4"
-          />
-        </div>
+        <Input
+          label="Title"
+          name="title"
+          handleChange={changeArticle}
+          type="text"
+        />
+        <Input
+          label="Date"
+          name="date"
+          handleChange={changeArticle}
+          type="date"
+        />
+        <Input
+          label="Author"
+          name="author"
+          handleChange={changeArticle}
+          type="text"
+        />
+        <Input
+          label="Reading Time"
+          name="readingTime"
+          handleChange={changeArticle}
+          type="number"
+        />
 
-        <div className="p-6">
-          <label className="block text-left text-2xl font-bold">Date</label>
-          <input
-            name="date"
-            onChange={changeArticle}
-            type="text"
-            className="p-6 border-2 border-blue-600 w-300 rounded-2xl mt-4"
-          />
-        </div>
+        <Textarea />
 
         <Footer />
       </div>
