@@ -9,7 +9,7 @@
       "content": "A variable is like a box where you can store data or a reference to data. In this article, you will learn how to create and use variables. You'll also learn about the different data types in JavaScript and how to use them.Let's get started! What is a Variable? Example #1 When a child is born, they are given a name and throughout their life, they'll be referred to by that name (unless the name gets changed at some point). Have you seen anyone without a name? How were you able to call them? In an ideal world, everyone should have a name or a unique way we can refer to them. In JavaScript, every variable has a name."
     },
     {
-      "id": 2,
+      "id": "2",
       "title": "Data Types",
       "readingTime": 2,
       "date": "2026/11/29",
@@ -17,7 +17,7 @@
       "content": "A JavaScript variable can hold 8 types of data. 7 Primitive Data Types and 1 Object Data Type. The Object data type can hold many different object types. String: A text of characters enclosed in quotes. Number: A number representing a mathematical value. Bigint: A number representing a large integer. Boolean: A data type representing true or false. Object: A collection of key-value pairs of data. Undefined: A primitive variable with no assigned value. Null: A primitive value representing object absence. Symbol: A unique and primitive identifier."
     },
     {
-      "id": 3,
+      "id": "3",
       "title": "Operators",
       "readingTime": 1,
       "date": "2026/11/22",
@@ -25,7 +25,7 @@
       "content": "The Assignment Operator = assigns values. The Addition Operator + adds values. The Multiplication Operator * multiplies values. The Comparison Operator > compares values."
     },
     {
-      "id": 4,
+      "id": "4",
       "title": "Loops",
       "readingTime": 2,
       "date": "2026/11/21",
@@ -33,7 +33,7 @@
       "content": "You can think of a loop as a computerized version of the game where you tell someone to take X steps in one direction, then Y steps in another. The statements for loops provided in JavaScript are: for statement do...while statement. while statement. labeled statement. break statement. continue statement. for...in statement. for...of statement."
     },
     {
-      "id": 5,
+      "id": "5",
       "title": "Functions",
       "readingTime": 1,
       "date": "2026/11/24",
@@ -41,7 +41,7 @@
       "content": "Functions are one of the fundamental building blocks in JavaScript. A function in JavaScript is similar to a procedure—a set of statements that performs a task or calculates a value, but for a procedure to qualify as a function, it should take some input and return an output where there is some obvious relationship between the input and the output. To use a function, you must define it somewhere in the scope from which you wish to call it."
     },
     {
-      "id": 6,
+      "id": "6",
       "title": "Array",
       "readingTime": 2,
       "date": "2026/11/20",
@@ -49,7 +49,7 @@
       "content": "In JavaScript, arrays aren't primitives but are instead Array objects with the following core characteristics: JavaScript arrays are resizable and can contain a mix of different data types. (When those characteristics are undesirable, use typed arrays instead.) JavaScript arrays are not associative arrays and so, array elements cannot be accessed using arbitrary strings as indexes, but must be accessed using nonnegative integers (or their respective string form) as indexes. JavaScript arrays are zero-indexed: the first element of an array is at index 0, the second is at index 1, and so on — and the last element is at the value of the array's length property minus 1. JavaScript array-copy operations create shallow copies. (All standard built-in copy operations with any JavaScript objects create shallow copies, rather than deep copies)."
     },
     {
-      "id": 7,
+      "id": "7",
       "title": "Object",
       "readingTime": 3,
       "date": "2026/11/29",
@@ -57,12 +57,13 @@
       "content": "Nearly all objects in JavaScript are instances of Object; a typical object inherits properties (including methods) from Object.prototype, although these properties may be shadowed (a.k.a. overridden). The only objects that don't inherit from Object.prototype are those with null prototype, or descended from other null prototype objects. Changes to the Object.prototype object are seen by all objects through prototype chaining, unless the properties and methods subject to those changes are overridden further along the prototype chain. This provides a very powerful although potentially dangerous mechanism to override or extend object behavior. To make it more secure, Object.prototype is the only object in the core JavaScript language that has immutable prototype — the prototype of Object.prototype is always null and not changeable."
     },
     {
-      "id": 8,
+      "id": "8",
       "title": "Methods in Array",
       "readingTime": 2,
       "date": "2026/11/28",
       "author": "Zahra Ahmadi",
       "content": "Array methods have different behaviors when encountering empty slots in sparse arrays. In general, older methods (e.g., forEach) treat empty slots differently from indices that contain undefined. Methods that have special treatment for empty slots include the following: concat(), copyWithin(), every(), filter(), flat(), flatMap(), forEach(), indexOf(), lastIndexOf(), map(), reduce(), reduceRight(), reverse(), slice(), some(), sort(), and splice(). Iteration methods such as forEach don't visit empty slots at all. Other methods, such as concat, copyWithin, etc., preserve empty slots when doing the copying, so in the end the array is still sparse."
     }
-  ]
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }

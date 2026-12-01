@@ -1,3 +1,4 @@
+import Notfound from "./components/notfound/NotFound";
 import AboutUs from "./pages/aboutus/AboutUs";
 import ArticlePage from "./pages/articlePage/ArticlePage";
 import CreateArticle from "./pages/createArticle/CreateArticle";
@@ -8,6 +9,7 @@ function App() {
   return (
     <div>
       <Routes>
+        <Route path="*" element={<Notfound />} />
         <Route path="/" element={<Home />} />
         <Route path="/about" element={<AboutUs />} />
         <Route path="/articles/:id" element={<ArticlePage />} />

@@ -1,13 +1,13 @@
-function Textarea() {
+function Textarea(props) {
   return (
     <div className="p-6">
-      <h1 className="text-2xl font-bold">Content</h1>
-
-      <input
-        type="text"
-        name="content"
-        className="p-6 border-2 border-blue-600 w-300 rounded-2xl mt-4 has-[100px]:"
-      />
+      <label className="block text-left text-2xl font-bold">
+        {props.label}
+      </label>
+      <textarea
+        onChange={props.handleChange}
+        className="w-300 h-[200px] border-2 border-blue-600 rounded-2xl mt-4 text-2xl font-medium text-amber-400"
+      ></textarea>
     </div>
   );
 }

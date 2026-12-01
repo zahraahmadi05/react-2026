@@ -8,12 +8,6 @@ function Navbar() {
       <h3 className="font-bold text-2xl text-red-800">{title}</h3>
       <ul className="flex gap-8 cursor-pointer font-medium">
         <li>
-          <Link to="/articles">Articles</Link>
-        </li>
-        <li>
-          <Link to="/newarticles">New Article</Link>
-        </li>
-        <li>
           <Link to="/about">About React</Link>
         </li>
         <li>
